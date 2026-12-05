@@ -42,7 +42,7 @@ jobs:
   test:
     name: Test (shard ${{ matrix.shardIndex }}/${{ matrix.shardTotal }})
     needs: validation
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 20
     strategy:
       fail-fast: false
