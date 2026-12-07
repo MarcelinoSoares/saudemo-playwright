@@ -14,6 +14,7 @@ test.describe('Products - Network Layer', () => {
 
   test('all product images load successfully', async ({page}) => {
     const images = page.locator('.inventory_item_img img');
+    await expect(images.first()).toBeVisible();
     const count = await images.count();
     expect(count).toBeGreaterThan(0);
 
